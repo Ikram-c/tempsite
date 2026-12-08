@@ -1,55 +1,43 @@
-import {
-  initTheme,
-  initScrollProgressAndSpy,
-  initCopyEmail
-} from "./theme.js";
-import { initTechDock } from "./tech-dock.js";
-import { initDemosAndStage } from "./demos-stage.js";
-import { initRepos } from "./repos.js";
+const menuButton = document.getElementById("menu-button");
+const siteNav = document.getElementById("site-nav");
 
-async function loadSiteData() {
-  const response = await fetch("./data/site-data.json");
-  if (!response.ok) {
-    throw new Error(`Failed to load site-data.json (${response.status})`);
-  }
-  return response.json();
+function closeMenu() {
+  if (!menuButton || !siteNav) return;
+  menuButton.setAttribute("aria-expanded", "false");
+  siteNav.classList.remove("is-open");
+  menuButton.querySelector(".menu-mark").textContent = "+";
+  document.body.style.overflow = "";
 }
 
-async function bootstrap() {
-  initTheme();
-  initScrollProgressAndSpy();
-  initCopyEmail();
+if (menuButton && siteNav) {
+  menuButton.addEventListener("click", () => {
+    const willOpen = menuButton.getAttribute("aria-expanded") !== "true";
+    menuButton.setAttribute("aria-expanded", String(willOpen));
+    siteNav.classList.toggle("is-open", willOpen);
+    menuButton.querySelector(".menu-mark").textContent = willOpen ? "×" : "+";
+    document.body.style.overflow = willOpen ? "hidden" : "";
+  });
 
-  let repoController = null;
-
-  try {
-    const siteData = await loadSiteData();
-    initDemosAndStage(siteData.demos || []);
-    repoController = initRepos(
-      siteData.repos || [],
-      siteData.initialVisibleRepos || 6
-    );
-  } catch (err) {
-    console.error("Portfolio data load error:", err);
-    const repoEmpty = document.getElementById("repo-empty");
-    if (repoEmpty) {
-      repoEmpty.hidden = false;
-      repoEmpty.textContent =
-        "Serve over localhost or GitHub Pages (e.g. python3 -m http.server 8080) to load data/site-data.json.";
-    }
-  }
-
-  initTechDock({
-    onTechModeChange(enabled) {
-      if (enabled && repoController) {
-        repoController.setShowAll(true);
-      }
-    }
+  siteNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
   });
 }
 
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", bootstrap);
-} else {
-  bootstrap();
-}
+document.querySelectorAll("[data-copy-email]").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const email = button.getAttribute("data-copy-email");
+    if (!email) return;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      const toast = document.getElementById("toast");
+      if (!toast) return;
+      toast.textContent = `Copied ${email}`;
+      toast.classList.add("is-visible");
+      window.setTimeout(() => toast.classList.remove("is-visible"), 2200);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+});
