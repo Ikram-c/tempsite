@@ -13,6 +13,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
   background: var(--ink);
 }
 
@@ -55,6 +56,13 @@ button {
   font: inherit;
 }
 
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--acid);
+  outline-offset: 4px;
+}
+
 img {
   display: block;
   width: 100%;
@@ -86,7 +94,7 @@ img {
 }
 
 .site-header {
-  position: absolute;
+  position: fixed;
   z-index: 10;
   top: 0;
   left: 0;
@@ -96,6 +104,9 @@ img {
   width: 100%;
   padding: 1.4rem clamp(1.2rem, 4vw, 4.5rem);
   color: var(--paper-bright);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(17, 19, 24, 0.88);
+  backdrop-filter: blur(14px);
 }
 
 .wordmark {
@@ -120,8 +131,19 @@ img {
 }
 
 .site-nav a {
+  position: relative;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
+}
+
+.site-nav a[aria-current="true"]::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.55rem;
+  left: 0;
+  height: 2px;
+  content: "";
+  background: var(--acid);
 }
 
 .site-nav a span {
@@ -827,11 +849,20 @@ details[open] .timeline-toggle::after {
     color: var(--paper-bright);
     background: var(--ink);
     font-size: 2.5rem;
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
     transform: translateY(-105%);
-    transition: transform 240ms ease;
+    transition:
+      transform 240ms ease,
+      opacity 180ms ease,
+      visibility 240ms;
   }
 
   .site-nav.is-open {
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
     transform: translateY(0);
   }
 

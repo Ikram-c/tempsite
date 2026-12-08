@@ -1,5 +1,6 @@
 const menuButton = document.getElementById("menu-button");
 const siteNav = document.getElementById("site-nav");
+const menuLinks = siteNav ? [...siteNav.querySelectorAll("a")] : [];
 
 function closeMenu() {
   if (!menuButton || !siteNav) return;
@@ -16,12 +17,38 @@ if (menuButton && siteNav) {
     siteNav.classList.toggle("is-open", willOpen);
     menuButton.querySelector(".menu-mark").textContent = willOpen ? "×" : "+";
     document.body.style.overflow = willOpen ? "hidden" : "";
+    if (willOpen) menuLinks[0]?.focus();
   });
 
-  siteNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+  menuLinks.forEach((link) => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
+    if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+      menuButton.focus();
+    }
   });
+  window.matchMedia("(min-width: 901px)").addEventListener("change", closeMenu);
+}
+
+const sections = [...document.querySelectorAll("main section[id]")];
+if ("IntersectionObserver" in window && sections.length) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (!visible) return;
+
+      menuLinks.forEach((link) => {
+        const isCurrent = link.getAttribute("href") === `#${visible.target.id}`;
+        if (isCurrent) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    },
+    { rootMargin: "-20% 0px -65% 0px", threshold: [0, 0.25] },
+  );
+
+  sections.forEach((section) => sectionObserver.observe(section));
 }
 
 document.querySelectorAll("[data-copy-email]").forEach((button) => {
