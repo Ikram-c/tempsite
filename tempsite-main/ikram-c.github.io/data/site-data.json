@@ -1,0 +1,168 @@
+{
+  "initialVisibleRepos": 6,
+  "showcaseListUrl": "https://github.com/stars/Ikram-c/lists/showcase-repos",
+  "demos": [
+    {
+      "id": "hexcover",
+      "title": "HexCover",
+      "category": "geospatial",
+      "tag": "Geospatial Mapping",
+      "badge": "Live Demo",
+      "description": "Divides map regions into uniform hexagons and checks where satellite imagery is available.",
+      "solves": "Evaluating spatial sampling bias and validating Earth observation coverage before data ingestion.",
+      "underTheHood": "Uber H3 Indexing, Vectorised NumPy, Nesterov 2D GJK Geometry",
+      "repoUrl": "https://github.com/Ikram-c/hexcover",
+      "externalUrl": "https://aistudio.google.com/apps/3be5d261-d680-4e1a-953d-6d2c605b80bd?showPreview=true",
+      "flutterUrl": ""
+    },
+    {
+      "id": "compare-compress",
+      "title": "CompareCompress",
+      "category": "vision",
+      "tag": "Image Quality",
+      "badge": "Live Demo",
+      "description": "Visualises how different websites compress a source image and where regional detail is lost.",
+      "solves": "Spotting subtle re-encoding artefacts across uploaded photography and scientific frames.",
+      "underTheHood": "Per-pixel ΔE2000 CIE Lab Heat Maps, C++17 / OpenCL Parity",
+      "repoUrl": "https://github.com/Ikram-c/CompareCompress",
+      "externalUrl": "https://ai.studio/apps/fdfaaaa3-46c1-42f6-9be0-49978ef17c53",
+      "flutterUrl": ""
+    },
+    {
+      "id": "cloud-carcam",
+      "title": "Cloud_CarCam",
+      "category": "video",
+      "tag": "Smart Video Storage",
+      "badge": "Live Demo",
+      "description": "Cuts cloud storage waste by archiving continuous camera feeds based on real motion and network state.",
+      "solves": "Querying selective moments in cloud video archives without downloading multi-gigabyte recordings.",
+      "underTheHood": "OME-Zarr Chunked Arrays, GPX Telemetry Gating & Causal Filtering",
+      "repoUrl": "https://github.com/Ikram-c/Cloud_CarCam",
+      "externalUrl": "https://ai.studio/apps/a7aed746-a228-457c-ae98-5028ba391e51",
+      "flutterUrl": ""
+    },
+    {
+      "id": "plum-image-tools",
+      "title": "PlumImageTools",
+      "category": "vision",
+      "tag": "Vision Dataset Cleaner",
+      "badge": "Live Demo",
+      "description": "General-purpose toolkit for cleaning vision datasets and resolving overlapping object annotations.",
+      "solves": "Preventing double-counted objects across tiled aerial and microscopy image datasets.",
+      "underTheHood": "Sweep-Line & Segment Trees, NetworkX Graph Transitivity",
+      "repoUrl": "https://github.com/Ikram-c/PlumImageTools",
+      "externalUrl": "https://ai.studio/apps/60d04018-f6ef-4b42-850d-6ccc2b214918",
+      "flutterUrl": ""
+    }
+  ],
+  "repos": [
+    {
+      "name": "PlumImageTools",
+      "summary": "Comprehensive computer vision toolkit for cleaning image datasets, manipulating COCO masks, and resolving overlapping annotations.",
+      "techSpec": "Sweep-line segment trees, NetworkX transitive reduction, autoencoder clustering & COCO JSON slicing.",
+      "lang": "Python",
+      "tags": ["Computer Vision", "COCO"],
+      "updated": "Oct 2026",
+      "url": "https://github.com/Ikram-c/PlumImageTools"
+    },
+    {
+      "name": "hexcover",
+      "summary": "Geospatial processing pipeline converting OpenStreetMap regions and point clusters into uniform H3 hexagon grids to validate satellite coverage.",
+      "techSpec": "Pure-NumPy vectorised H3 indexing, Nesterov 2D GJK intersection & multi-layer WEBKNOSSOS export.",
+      "lang": "Python",
+      "tags": ["H3 Geospatial", "NumPy"],
+      "updated": "Oct 2026",
+      "url": "https://github.com/Ikram-c/hexcover"
+    },
+    {
+      "name": "CompareCompress",
+      "summary": "Single-day C++ desktop build visualising how different websites compress a source image and where regional data loss occurs.",
+      "techSpec": "C++17, OpenCL/CPU compute parity, OpenCV & Dear ImGui rendering per-pixel CIE Lab Delta-E 2000 heatmaps.",
+      "lang": "C++",
+      "tags": ["Image Quality", "OpenCL"],
+      "updated": "Oct 2026",
+      "url": "https://github.com/Ikram-c/CompareCompress"
+    },
+    {
+      "name": "UAV_unsupervised_litter_counter",
+      "summary": "Unsupervised, lightweight, and rapid tool to count and locate distinct individual objects across overlapping annotated aerial image datasets.",
+      "techSpec": "OpenDroneMap log parsing, OpenCV homography frame grouping & zero-GPU bounding-box graph transitivity.",
+      "lang": "Python",
+      "tags": ["UAV / Drone", "Zero-GPU"],
+      "updated": "Sep 2026",
+      "url": "https://github.com/Ikram-c/UAV_unsupervised_litter_counter"
+    },
+    {
+      "name": "Cloud_CarCam",
+      "summary": "Cloud-optimised motion- and network-aware video archiver utilising OME-Zarr storage and causal filtering.",
+      "techSpec": "Physics-based exposure gating, GPX telemetry coverage chunking & OME-Zarr selective cloud reads.",
+      "lang": "Python",
+      "tags": ["OME-Zarr", "Video"],
+      "updated": "Aug 2026",
+      "url": "https://github.com/Ikram-c/Cloud_CarCam"
+    },
+    {
+      "name": "Cloud_optimised_CCTV",
+      "summary": "Cloud-optimised motion tracking web application using the Zarr chunked storage format for selective video querying.",
+      "techSpec": "Optical-flow motion indexing & Zarr v3 chunked array streaming without full-file downloads.",
+      "lang": "Python",
+      "tags": ["Zarr", "Motion Tracking"],
+      "updated": "Jul 2026",
+      "url": "https://github.com/Ikram-c/Cloud_optimised_CCTV"
+    },
+    {
+      "name": "computer_vision_annotation_heatmap_tool",
+      "summary": "Diagnostic utility generating spatial density heatmaps to inspect bounding-box and annotation bias across computer vision datasets.",
+      "techSpec": "2D spatial kernel density accumulation across COCO/YOLO coordinate distributions.",
+      "lang": "Python",
+      "tags": ["Dataset QA", "Heatmaps"],
+      "updated": "Jul 2026",
+      "url": "https://github.com/Ikram-c/computer_vision_annotation_heatmap_tool"
+    },
+    {
+      "name": "eo_connect_sample",
+      "summary": "Lightweight Earth observation connector sample for querying, validating, and pulling satellite scene metadata cleanly.",
+      "techSpec": "YAML-externalised STAC/EO catalog query client with strict schema & bounds checks.",
+      "lang": "Python",
+      "tags": ["Earth Observation", "Satellite"],
+      "updated": "Jun 2026",
+      "url": "https://github.com/Ikram-c/eo_connect_sample"
+    },
+    {
+      "name": "AzureML_GUI_Mock",
+      "summary": "Cleaned, modular desktop GUI iteration of an internal workflow utility built to speed up cloud resource management and ML job deployments.",
+      "techSpec": "Strict MVC architecture in Tkinter/ttk with async background worker threads, Azure-SDK & local mock sandboxing.",
+      "lang": "Python",
+      "tags": ["Azure ML", "Desktop GUI"],
+      "updated": "Jun 2026",
+      "url": "https://github.com/Ikram-c/AzureML_GUI_Mock"
+    },
+    {
+      "name": "zarr_video_frame_extraction",
+      "summary": "High-throughput utility converting large raw video recordings into cloud-ready Zarr arrays for fast chunk-level frame access.",
+      "techSpec": "Multiprocessing OpenCV frame decoding piped into compressed N-dimensional Zarr stores.",
+      "lang": "Python",
+      "tags": ["Zarr", "Video Pipeline"],
+      "updated": "Jun 2026",
+      "url": "https://github.com/Ikram-c/zarr_video_frame_extraction"
+    },
+    {
+      "name": "public_sahi_almost_splitter",
+      "summary": "Companion repository for 'The SAHI Polygon Splitter' Medium article—slicing large COCO instance annotations across overlapping tiles.",
+      "techSpec": "Non-IoU polygon clipping & tile boundary deduplication resolving upstream SAHI data-leak edge cases.",
+      "lang": "Python",
+      "tags": ["SAHI", "Polygon Geometry"],
+      "updated": "May 2026",
+      "url": "https://github.com/Ikram-c/public_sahi_almost_splitter"
+    },
+    {
+      "name": "reddit_nlp_analysis",
+      "summary": "Exploratory natural language processing notebook pipeline analysing large-scale community text discussions and sentiment patterns.",
+      "techSpec": "Tokenisation, topic clustering & sentiment distribution pipelines in Jupyter/Python.",
+      "lang": "Jupyter Notebook",
+      "tags": ["NLP", "Text Analytics"],
+      "updated": "May 2023",
+      "url": "https://github.com/Ikram-c/reddit_nlp_analysis"
+    }
+  ]
+}
