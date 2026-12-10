@@ -1,445 +1,375 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ikram Choudhury — Data Scientist &amp; AI Solutions Specialist</title>
-  <meta name="description" content="Data Scientist and AI Solutions Specialist focusing on computer vision, geospatial systems, and lightweight, transparent engineering solutions." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ikram Choudhury — Data Scientist & AI Specialist</title>
+    <meta
+      name="description"
+      content="Ikram Choudhury is a data scientist and AI solutions specialist building practical computer vision, geospatial, and scientific software."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-  <link rel="stylesheet" href="./css/tokens.css" />
-  <link rel="stylesheet" href="./css/layout.css" />
-  <link rel="stylesheet" href="./css/components.css" />
-
-  <script type="module" src="./js/main.js"></script>
-</head>
-<body>
-  <a class="skip-link" href="#intro">Skip to main content</a>
-
-  <!-- Retractable Side Tab & Dynamic Technical Info Toggle -->
-  <aside class="tech-dock" id="tech-dock" data-dock-open="false" aria-label="Technical detail view controls">
-    <button
-      class="tech-dock-tab mono"
-      id="tech-dock-tab"
-      type="button"
-      aria-expanded="false"
-      aria-controls="tech-dock-panel"
-      title="Open Technical Info Toggle"
-    >
-      <span class="tab-dot" aria-hidden="true"></span>
-      <span class="tab-code-label">&lt;/&gt;</span>
-      <span class="tab-chevron" aria-hidden="true">&lsaquo;</span>
-    </button>
-
-    <div class="tech-dock-panel" id="tech-dock-panel">
-      <div class="dock-header">
-        <span class="dock-title">Technical View</span>
-        <button class="dock-hide-btn mono" id="tech-dock-hide" type="button" aria-label="Hide side panel">
-          Hide &rsaquo;
-        </button>
-      </div>
-      <p class="dock-desc">
-        Reveal all engineering stacks, citations, and repo specs across the page.
-      </p>
-      <button
-        class="tech-switch-btn mono"
-        id="tech-mode-switch"
-        type="button"
-        role="switch"
-        aria-checked="false"
-      >
-        <span id="tech-switch-label">Tech Info: Off</span>
-        <span class="switch-pill" aria-hidden="true">
-          <span class="switch-knob"></span>
-        </span>
+    <header class="site-header" id="top">
+      <a class="wordmark display" href="#top" aria-label="Ikram Choudhury, home">IC<span>.</span></a>
+      <button class="menu-button mono" id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span>Menu</span>
+        <span class="menu-mark" aria-hidden="true">+</span>
       </button>
-    </div>
-  </aside>
-
-  <div class="wrapper" id="top">
-    <!-- Sticky Numbered Header -->
-    <header class="topbar">
-      <div class="topbar-inner">
-        <nav aria-label="Primary sections">
-          <ul class="nav-links mono">
-            <li><a href="#intro" data-nav="intro"><span class="nav-num">1.</span>Intro</a></li>
-            <li><a href="#highlight" data-nav="highlight"><span class="nav-num">2.</span>Highlight</a></li>
-            <li><a href="#demos" data-nav="demos"><span class="nav-num">3.</span>Demos</a></li>
-            <li><a href="#repos" data-nav="repos"><span class="nav-num">4.</span>Repos</a></li>
-            <li><a href="#cv" data-nav="cv"><span class="nav-num">5.</span>CV</a></li>
-            <li><a href="#contact" data-nav="contact"><span class="nav-num">6.</span>Contact</a></li>
-          </ul>
-        </nav>
-        <button class="icon-btn mono" id="theme-btn" type="button" aria-label="Switch color theme">
-          Dark
-        </button>
-      </div>
-      <div class="progress-track" aria-hidden="true">
-        <div class="progress-bar" id="scroll-progress"></div>
-      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#work"><span>01.</span> Repositories</a>
+        <a href="#about"><span>02.</span> About</a>
+        <a href="#experience"><span>03.</span> CV</a>
+        <a href="#contact"><span>04.</span> Contact</a>
+      </nav>
     </header>
 
-    <main>
-      <!-- 1. Plain-English Intro + Quick Recruiter Actions + Collapsible Tech Stack -->
-      <section id="intro" class="section" data-section="intro">
-        <div class="status-row mono">
-          <span class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Open to roles &amp; collaborations</span>
-          </span>
-          <span class="status-pill">London &amp; UK</span>
-          <span class="status-pill status-pill-tech tech-only-inline">Technical Mode Active</span>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-intro">
+          <p class="eyebrow mono"><span class="status-dot"></span> London, UK · Available for the right role</p>
+          <p class="hero-kicker display">Open-source tools. Production thinking. Measurable outcomes.</p>
         </div>
 
-        <h1 class="hero-name">Ikram Choudhury</h1>
-        <p class="hero-sub mono">Data Scientist &amp; AI Solutions Specialist &middot; Space &amp; Aerospace Engineering</p>
-
-        <p class="bio-copy">
-          I build grounded, practical software where grand claims of AI take a back seat to reliable results. Focusing on lightweight and transparent computer vision and data science, my work has spanned contributing to the 2026 ESA Hydro-GNSS satellite mission, writing production flight-analysis code at British Airways, and scaling terabyte-level marine imaging systems at Cefas into dependable tools that non-technical teams can actually use.
-        </p>
-
-        <div class="tech-callout tech-only">
-          <span class="tech-callout-label mono">Engineering Systems Profile</span>
-          First-principles computer vision &amp; MLOps architect specialising in zero-GPU geometric deduplication (sweep-line segment trees, NetworkX graph transitivity), hardware-agnostic GPU compute (C++, Vulkan, OpenCL), and chunked petabyte-ready storage (OME-Zarr, Nextflow, Python, R, SQL).
-        </div>
-
-        <div class="quick-actions">
-          <a class="btn-primary" href="#demos">Try Live Demos</a>
-          <a class="btn-secondary" href="#highlight">2026 ICES Report</a>
-          <a class="btn-secondary" href="#repos">12 Showcase Repos</a>
-          <button class="btn-secondary mono" type="button" data-copy-email="ikramc.work@gmail.com">
-            Copy Email
-          </button>
-        </div>
-
-        <details class="dropdown" data-tech-drawer>
-          <summary class="dropdown-summary">
-            <div class="dropdown-label">
-              <span class="dropdown-title">Technical Approach &amp; Engineering Stack</span>
-              <span class="dropdown-meta">Optional for engineers: tap to view languages, GPU compute &amp; methods</span>
+        <div class="hero-grid">
+          <div class="hero-title-wrap">
+            <p class="label mono">Data Scientist / AI Solutions Specialist</p>
+            <h1 class="display" id="hero-title">Ikram<br />Choudhury</h1>
+            <div class="hero-actions mono">
+              <a class="button button-solid" href="#work">Explore repositories</a>
+              <button class="button" type="button" data-copy-email="ikramc.work@gmail.com">Copy email</button>
             </div>
-            <span class="dropdown-icon mono" aria-hidden="true"></span>
-          </summary>
-          <div class="dropdown-body">
-            <p>
-              I treat codebases as systems of data transformations, choosing hardware-agnostic, memory-conscious architectures over unnecessary neural network bloat.
-            </p>
-            <ul class="clean-list">
-              <li><strong>Computer Vision &amp; Geospatial:</strong> Terabyte-scale imaging workflows, SLAM orthomosaics, zero-GPU aerial deduplication, Elliptic Fourier otolith morphometrics, 3D stereo underwater depth estimation, and H3 hexagonal satellite validation.</li>
-              <li><strong>Languages &amp; Compute:</strong> Python, C++, Vulkan, OpenCL, Cython, Nextflow, R, SQL, and cross-platform web/mobile UI toolkits across AWS, Azure, Linux, Windows, and macOS.</li>
-              <li><strong>Signal &amp; Data Systems:</strong> Spaceborne GNSS-Reflectometry (Doppler Delay Maps), Extended Kalman Filters, causal inference, RAG workflows, and cloud-native OME-Zarr video archiving.</li>
-            </ul>
           </div>
-        </details>
+
+          <figure class="portrait-frame">
+            <div class="photo-index mono">SUBJECT 001 / LDN</div>
+            <img
+              src="./imports/IMG_2317_Copy_Original__1_.png"
+              alt="Black and white portrait of Ikram Choudhury"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <figcaption class="mono">
+              <span>Computer vision</span>
+              <span>Aerospace</span>
+              <span>Data systems</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-foot mono">
+          <span>Scroll to inspect</span>
+          <span class="line"></span>
+          <span>Portfolio / 2026</span>
+        </div>
       </section>
 
-      <!-- 2. Featured Scientific Highlight: ICES WKETAC 2026 Report -->
-      <section id="highlight" class="section" data-section="highlight" aria-labelledby="highlight-heading">
-        <div class="section-header">
-          <h2 id="highlight-heading" class="section-title">Featured Scientific Contribution</h2>
-          <span class="section-count mono">ICES Scientific Reports &middot; March 2026</span>
-        </div>
-        <p class="section-lead">
-          Peer-reviewed international collaboration translating automated computer vision into global fisheries management standards.
+      <section class="manifesto">
+        <p class="section-number mono">00 / Approach</p>
+        <p class="display">
+          I publish practical software where grand claims of <em>AI</em> take a back seat to inspectable results.
         </p>
+        <div class="manifesto-note mono">
+          Twelve public repositories across computer vision, geospatial systems, cloud video, scientific
+          computing, and tools that non-technical teams can actually use.
+        </div>
+      </section>
 
-        <article class="highlight-card">
-          <div class="highlight-top mono">
-            <span class="highlight-badge">Co-Author &amp; Contributor &middot; WKETAC</span>
-            <span>Vol. 8, Issue 7 &middot; DOI: 10.17895/ices.pub.31161292</span>
+      <section class="work section-shell" id="work" aria-labelledby="work-title">
+        <header class="section-heading">
+          <div>
+            <p class="section-number mono">01 / Open-source archive</p>
+            <h2 class="display" id="work-title">Tools built for<br />real problems.</h2>
           </div>
+          <p class="section-aside mono">Twelve public repositories spanning computer vision, cloud video, geospatial analysis, data tooling, and C++ experimentation.</p>
+        </header>
 
-          <div class="highlight-body">
-            <h3 class="highlight-title">
-              Workshop on emerging methods and technologies for the automated analysis of calcified structures (WKETAC)
-            </h3>
-
-            <p class="highlight-summary">
-              Over one million fish calcified structures (otoliths and scales) are collected and analysed globally every year to determine fish age and stock health for commercial fisheries negotiations. Alongside 70 international researchers under the International Council for the Exploration of the Sea (ICES), I contributed computer vision, GPU-accelerated shape analysis, and reproducible implementation insights to help standardise automated biological monitoring across institutes.
-            </p>
-
-            <ul class="highlight-points">
-              <li><strong>Operational Impact:</strong> Evaluated cost-benefit trade-offs and best practices for deploying transparent, reproducible AI and 2D/3D image-processing tools alongside human readers.</li>
-              <li><strong>International Framework:</strong> Helped lay the groundwork for shared expertise repositories and a cross-institute "digital twin" archive of biological imagery to train operational monitoring tools.</li>
-            </ul>
-
-            <div class="highlight-actions">
-              <a class="btn-primary mono"
-                 href="https://ices-library.figshare.com/articles/report/Workshop_on_emerging_methods_and_technologies_for_the_automated_analysis_of_calcified_structures_WKETAC_/31161292"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                ICES Library (Official Report) &nearr;
-              </a>
-              <a class="btn-secondary mono"
-                 href="https://www.researchgate.net/publication/404040988_Workshop_on_emerging_methods_and_technologies_for_the_automated_analysis_of_calcified_structures_WKETAC"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                ResearchGate Full-Text &nearr;
-              </a>
+        <article class="feature">
+          <div class="feature-image">
+            <img
+              src="./uploads/landscape.jpg"
+              alt="Dramatic coastline and lighthouse at sunset"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="stamp display">Featured<br />Contribution</span>
+            <span class="image-code mono">WKETAC / ICES / 2026</span>
+          </div>
+          <div class="feature-copy">
+            <div class="feature-meta mono">
+              <span>Scientific report</span>
+              <span>International collaboration</span>
             </div>
+            <h3 class="display">From pixels to fisheries policy.</h3>
+            <p>
+              Alongside 70 international researchers, I contributed computer vision, GPU-accelerated shape
+              analysis, and reproducible implementation guidance to standardise automated fish-ageing methods.
+            </p>
+            <ul class="mono impact-list">
+              <li>Co-author & contributor · ICES Scientific Reports, Vol. 8</li>
+              <li>Transparent 2D/3D imaging workflows for global monitoring</li>
+              <li>Shared biological image archives and operational standards</li>
+            </ul>
+            <a
+              class="text-link mono"
+              href="https://ices-library.figshare.com/articles/report/Workshop_on_emerging_methods_and_technologies_for_the_automated_analysis_of_calcified_structures_WKETAC_/31161292"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the official report <span>↗</span>
+            </a>
           </div>
+        </article>
 
-          <details class="spec-drawer" data-tech-drawer>
-            <summary class="spec-summary mono">
-              <span>Citation &amp; technical scope</span>
-              <span class="spec-state"></span>
+        <div class="repository-heading">
+          <div>
+            <p class="section-number mono">Code catalogue</p>
+            <h3 class="display">Repository index</h3>
+          </div>
+          <p class="mono">12 repositories · Python, C++ & notebooks</p>
+        </div>
+
+        <div class="repository-table-wrap">
+          <table class="repository-table">
+            <caption class="sr-only">Ikram Choudhury's public repository catalogue</caption>
+            <thead>
+              <tr>
+                <th scope="col">Repository name</th>
+                <th scope="col">Description</th>
+                <th scope="col">Language</th>
+                <th scope="col">Last updated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/PlumImageTools" target="_blank" rel="noopener noreferrer">PlumImageTools <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Oct 13</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/hexcover" target="_blank" rel="noopener noreferrer">hexcover <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Oct 19</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/Cloud_CarCam" target="_blank" rel="noopener noreferrer">Cloud_CarCam <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Oct 19</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/Cloud_optimised_CCTV" target="_blank" rel="noopener noreferrer">Cloud_optimised_CCTV <span>↗</span></a></td>
+                <td data-label="Description">A Cloud Optimised Motion Tracking WebApp (Proof of Concept) which uses the Zarr format</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Jul 31</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/UAV_unsupervised_litter_counter" target="_blank" rel="noopener noreferrer">UAV_unsupervised_litter_counter <span>↗</span></a></td>
+                <td data-label="Description">An unsupervised, lightweight and rapid tool to count and find distinct individual objects in annotated aerial image datasets.</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Sep 20</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/computer_vision_annotation_heatmap_tool" target="_blank" rel="noopener noreferrer">computer_vision_annotation_heatmap_tool <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Jul 11</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/public_sahi_almost_splitter" target="_blank" rel="noopener noreferrer">public_sahi_almost_splitter <span>↗</span></a></td>
+                <td data-label="Description">A quick repo for The SAHI Polygon splitter (almost) Medium article</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">May 13</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/eo_connect_sample" target="_blank" rel="noopener noreferrer">eo_connect_sample <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Jun 18</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/AzureML_GUI_Mock" target="_blank" rel="noopener noreferrer">AzureML_GUI_Mock <span>↗</span></a></td>
+                <td data-label="Description">A cleaned iteration of a legacy package I made last year to speed up cloud deployments</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Jun 17</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/reddit_nlp_analysis" target="_blank" rel="noopener noreferrer">reddit_nlp_analysis <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot notebook"></span>Jupyter Notebook</td>
+                <td data-label="Last updated">May 29, 2023</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/zarr_video_frame_extraction" target="_blank" rel="noopener noreferrer">zarr_video_frame_extraction <span>↗</span></a></td>
+                <td data-label="Description" class="empty">—</td>
+                <td data-label="Language"><span class="language-dot"></span>Python</td>
+                <td data-label="Last updated">Oct 13</td>
+              </tr>
+              <tr>
+                <td data-label="Repository"><a href="https://github.com/Ikram-c/CompareCompress" target="_blank" rel="noopener noreferrer">CompareCompress <span>↗</span></a></td>
+                <td data-label="Description">A single day C++ build to visualise how different websites compress a source image (very early stages with no API connectors, local build only)</td>
+                <td data-label="Language"><span class="language-dot cpp"></span>C++</td>
+                <td data-label="Last updated">Oct 13</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <a class="button showcase-link mono" href="https://github.com/stars/Ikram-c/lists/showcase-repos" target="_blank" rel="noopener noreferrer">
+          Open the showcase list on GitHub ↗
+        </a>
+      </section>
+
+      <section class="about section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-collage">
+          <div class="about-photo-primary">
+            <img
+              src="./uploads/workspace-setup.jpg"
+              alt="Ikram's multi-device engineering workspace"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="about-photo-secondary">
+            <img
+              src="./uploads/dark-candid.jpg"
+              alt="Dark candid silhouette by a window"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="scribble display">Engineering<br />with intent.</span>
+        </div>
+        <div class="about-copy">
+          <p class="section-number mono">02 / About</p>
+          <h2 class="display" id="about-title">Engineer first.<br />AI second.</h2>
+          <p class="about-lead">
+            I work where scientific reasoning, data, and production software meet.
+          </p>
+          <p>
+            My path runs from aerospace engineering and satellite signal processing to flight-analysis code at
+            British Airways and terabyte-scale marine imaging systems at Cefas. I favour transparent,
+            memory-conscious architectures over complexity for complexity’s sake.
+          </p>
+          <div class="skill-grid mono">
+            <span>Computer vision</span>
+            <span>Geospatial systems</span>
+            <span>Scientific Python</span>
+            <span>C++ / OpenCL / Vulkan</span>
+            <span>OME-Zarr / Nextflow</span>
+            <span>R / SQL / Cloud</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-shell" id="experience" aria-labelledby="experience-title">
+        <header class="section-heading">
+          <div>
+            <p class="section-number mono">03 / Field notes</p>
+            <h2 class="display" id="experience-title">Experience<br />& education.</h2>
+          </div>
+          <p class="section-aside mono">Open each entry for the full story.</p>
+        </header>
+
+        <div class="timeline">
+          <details open>
+            <summary>
+              <span class="timeline-date mono">2023 — 2026</span>
+              <span class="timeline-role display">Cefas</span>
+              <span class="timeline-title mono">AI Solutions Specialist</span>
+              <span class="timeline-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="spec-grid">
-              <div>
-                <span class="spec-label mono">Official Citation</span>
-                <span>ICES. 2026. <em>Workshop on emerging methods and technologies for the automated analysis of calcified structures (WKETAC)</em>. ICES Scientific Reports. 8:7. 32 pp. ISSN 2618-1371.</span>
-              </div>
-              <div>
-                <span class="spec-label mono">Related Engineering Work</span>
-                <span>Builds directly on my Cefas otolith computer vision and GPU-accelerated Elliptic Fourier Descriptor pipelines (OpenCL/Vulkan &amp; Bayesian morphometrics) presented at the ICES Annual Science Conference.</span>
-              </div>
+            <div class="timeline-body">
+              <p>
+                Engineered multi-language, terabyte-scale vision pipelines for UK marine science; overhauled the
+                Benthic AI litter project; accelerated plankton imaging; and designed 3D underwater stereo systems.
+              </p>
+              <p class="mono">Nextflow · Python · R · SQL · OpenCV · OME-Zarr</p>
             </div>
           </details>
-        </article>
-      </section>
-
-      <!-- 3. Usable AI Studio Demos + Flutter Web Preview Stage (Populated from data/site-data.json) -->
-      <section id="demos" class="section" data-section="demos" aria-labelledby="demos-heading">
-        <div class="section-header">
-          <h2 id="demos-heading" class="section-title">
-            Demo of personal projects (now usable demos)
-          </h2>
-          <span class="section-count mono" id="demo-count">Showing 4 of 4</span>
-        </div>
-        <p class="section-lead">
-          Interactive browser builds of my standalone tools—no local setup required.
-        </p>
-
-        <div class="filter-bar mono" role="toolbar" aria-label="Filter usable demos">
-          <button class="filter-chip" type="button" data-filter="all" aria-pressed="true">All (4)</button>
-          <button class="filter-chip" type="button" data-filter="geospatial" aria-pressed="false">Geospatial</button>
-          <button class="filter-chip" type="button" data-filter="vision" aria-pressed="false">Vision &amp; C++</button>
-          <button class="filter-chip" type="button" data-filter="video" aria-pressed="false">Video &amp; Cloud</button>
-        </div>
-
-        <div class="demo-list" id="demo-list"></div>
-
-        <!-- Inline Flutter Web & App Preview Stage -->
-        <div class="flutter-stage" id="flutter-stage" hidden>
-          <div class="stage-toolbar mono">
-            <strong id="stage-title">App Preview</strong>
-            <div class="stage-controls">
-              <button class="viewport-btn" type="button" data-vp="mobile" aria-pressed="true">Phone</button>
-              <button class="viewport-btn" type="button" data-vp="desktop" aria-pressed="false">Full</button>
-              <a class="viewport-btn" id="stage-ext-link" href="#" target="_blank" rel="noopener noreferrer">New Tab &nearr;</a>
-              <button class="viewport-btn" type="button" id="stage-close" aria-label="Close preview">Close &times;</button>
+          <details>
+            <summary>
+              <span class="timeline-date mono">2022 — 2023</span>
+              <span class="timeline-role display">British Airways</span>
+              <span class="timeline-title mono">Data & Software Consultant</span>
+              <span class="timeline-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="timeline-body">
+              <p>
+                Built predictive algorithms on large operational datasets as an embedded consultant working on
+                production flight-analysis software.
+              </p>
+              <p class="mono">Python · PostgreSQL · PySpark · TensorFlow · AWS</p>
             </div>
-          </div>
-          <div class="stage-canvas-wrap">
-            <div class="flutter-host" id="flutter-host" data-viewport="mobile"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. Showcase Repositories (Populated from data/site-data.json) -->
-      <section id="repos" class="section" data-section="repos" aria-labelledby="repos-heading">
-        <div class="section-header">
-          <h2 id="repos-heading" class="section-title">Showcase Repositories</h2>
-          <span class="section-count mono" id="repo-count">Showing 6 of 12</span>
-        </div>
-        <p class="section-lead">
-          Lightweight, transparent open-source tools from my curated 12-repository GitHub showcase list.
-        </p>
-
-        <div class="gh-list-banner">
-          <div class="gh-banner-text">
-            <span class="gh-banner-title">
-              <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
-              </svg>
-              <span>Ikram-c / <code>showcase-repos</code> (12 repositories)</span>
-            </span>
-            <span class="gh-banner-sub">AI Researcher focusing on Computer Vision &amp; Data Science — lightweight, transparent solutions.</span>
-          </div>
-          <a class="launch-btn mono"
-             href="https://github.com/stars/Ikram-c/lists/showcase-repos"
-             target="_blank"
-             rel="noopener noreferrer">
-            Open List on GitHub &nearr;
-          </a>
-        </div>
-
-        <div class="repo-controls">
-          <input
-            type="search"
-            id="repo-search"
-            class="search-input"
-            placeholder="Filter 12 repos by topic or language (e.g. Zarr, UAV, C++, Azure, SAHI)..."
-            aria-label="Filter showcase repositories"
-          />
-        </div>
-
-        <div class="repo-grid" id="repo-grid"></div>
-        <div class="empty-msg" id="repo-empty" hidden>
-          No repositories matched that filter. Clear the search box or open the full list on GitHub.
-        </div>
-
-        <div class="show-more-wrap">
-          <button class="btn-secondary mono" id="repo-toggle-btn" type="button">
-            Show All 12 Repositories
-          </button>
+          </details>
+          <details>
+            <summary>
+              <span class="timeline-date mono">2021 — 2022</span>
+              <span class="timeline-role display">University of Surrey</span>
+              <span class="timeline-title mono">MSc Space Engineering</span>
+              <span class="timeline-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="timeline-body">
+              <p>
+                Processed spaceborne GNSS-Reflectometry Doppler Delay Maps, contributing to the 2026 ESA
+                Hydro-GNSS mission and validating soil-moisture outputs against ESA SMOS data.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>
+              <span class="timeline-date mono">2016 — 2020</span>
+              <span class="timeline-role display">Brunel University</span>
+              <span class="timeline-title mono">BEng Aerospace Engineering</span>
+              <span class="timeline-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="timeline-body">
+              <p>
+                Honours thesis on conceptual UAV design, aerodynamic analysis, and automated
+                mission-configuration modelling across fixed-wing, multirotor, and VTOL airframes.
+              </p>
+            </div>
+          </details>
         </div>
       </section>
 
-      <!-- 5. Split Experience & Education Accordions -->
-      <section id="cv" class="section" data-section="cv" aria-labelledby="cv-heading">
-        <div class="section-header">
-          <h2 id="cv-heading" class="section-title">Experience &amp; Education</h2>
-          <span class="section-count mono">Tap row for details</span>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-top mono">
+          <span>04 / Contact</span>
+          <span>Typical reply: 24–48 hours</span>
         </div>
-
-        <p class="sub-kicker mono">Professional Experience</p>
-
-        <details class="dropdown" data-tech-drawer>
-          <summary class="dropdown-summary">
-            <div class="dropdown-label">
-              <span class="dropdown-title">Cefas &mdash; AI Solutions Specialist (Marine Science)</span>
-              <span class="dropdown-meta mono">Dec 2023 – July 2026 &middot; Lowestoft, UK</span>
-            </div>
-            <span class="dropdown-icon mono" aria-hidden="true"></span>
-          </summary>
-          <div class="dropdown-body">
-            <ul class="clean-list">
-              <li>Co-authored the March 2026 ICES WKETAC Scientific Report (<em>Vol. 8, Issue 7</em>) and presented automated fish-ageing computer vision methods supporting international North Sea negotiations.</li>
-              <li>Overhauled the UK's Benthic AI litter project and engineered multi-language terabyte-scale vision pipelines in Nextflow, Python, R, and SQL.</li>
-              <li>Accelerated European Plankton Imaging workflows, prototyped fisheries-advice RAG systems, and designed 3D underwater stereo video architecture.</li>
-            </ul>
-            <div class="repo-tech-note tech-only mono">
-              Architecture notes: Ported OpenDroneMap SLAM orthomosaics + OpenCV homography + NetworkX transitive closure to raise Benthic mAP from 30% to 70%; resolved data leakage in OBSS SAHI; built autoencoder bubble-filtering for flow-cytometer tar streams exporting to OME-Zarr 0.4.
-            </div>
-          </div>
-        </details>
-
-        <details class="dropdown" data-tech-drawer>
-          <summary class="dropdown-summary">
-            <div class="dropdown-label">
-              <span class="dropdown-title">Rockborne / British Airways &mdash; Data &amp; Software Consultant</span>
-              <span class="dropdown-meta mono">July 2022 – Feb 2023 &middot; London, UK</span>
-            </div>
-            <span class="dropdown-icon mono" aria-hidden="true"></span>
-          </summary>
-          <div class="dropdown-body">
-            <ul class="clean-list">
-              <li>Worked on production flight-analysis software as an embedded engineering consultant at British Airways.</li>
-              <li>Built predictive algorithms on large operational datasets using TensorFlow, SciPy, Git, AWS, and SQL.</li>
-            </ul>
-            <div class="repo-tech-note tech-only mono">
-              Stack notes: Python, PostgreSQL, PySpark, TensorFlow, SciPy, AWS, and production Git CI workflows.
-            </div>
-          </div>
-        </details>
-
-        <p class="sub-kicker mono">Education &amp; Academic Research</p>
-
-        <details class="dropdown" data-tech-drawer>
-          <summary class="dropdown-summary">
-            <div class="dropdown-label">
-              <span class="dropdown-title">MSc (Hons) Space Engineering &mdash; University of Surrey</span>
-              <span class="dropdown-meta mono">Jan 2021 – Mar 2022 &middot; Guildford, UK</span>
-            </div>
-            <span class="dropdown-icon mono" aria-hidden="true"></span>
-          </summary>
-          <div class="dropdown-body">
-            <ul class="clean-list">
-              <li>Master's thesis processed spaceborne GNSS-Reflectometry satellite data (Doppler Delay Maps), contributing to the 2026 ESA Hydro-GNSS space mission.</li>
-            </ul>
-            <div class="repo-tech-note tech-only mono">
-              Thesis notes: Processed SSTL TechDemoSat-1 Level 1-B feeds in MATLAB signal-processing &amp; ML toolboxes, validating soil-moisture outputs against ESA SMOS datasets.
-            </div>
-          </div>
-        </details>
-
-        <details class="dropdown" data-tech-drawer>
-          <summary class="dropdown-summary">
-            <div class="dropdown-label">
-              <span class="dropdown-title">BEng (Hons, 2.1) Aerospace Engineering &mdash; Brunel University</span>
-              <span class="dropdown-meta mono">Sept 2016 – Oct 2020 &middot; London, UK</span>
-            </div>
-            <span class="dropdown-icon mono" aria-hidden="true"></span>
-          </summary>
-          <div class="dropdown-body">
-            <ul class="clean-list">
-              <li>Integrated foundation year and Honours thesis on conceptual UAV design, aerodynamic analysis, and automated mission-configuration modelling.</li>
-            </ul>
-            <div class="repo-tech-note tech-only mono">
-              Thesis notes: Conceptual sizing, CAD, and CFD evaluation across fixed-wing, multirotor, and VTOL airframes—later adapted to optimise coastal drone survey parameters.
-            </div>
-          </div>
-        </details>
-      </section>
-
-      <!-- 6. Contact & Footer -->
-      <section id="contact" class="section" data-section="contact" aria-labelledby="contact-heading">
-        <div class="section-header">
-          <h2 id="contact-heading" class="section-title">Contact</h2>
-          <span class="section-count mono">Typical reply: 24–48h</span>
-        </div>
-
-        <div class="contact-cards">
-          <div class="contact-box">
-            <div>
-              <span class="contact-box-label mono">Direct Email</span>
-              <a class="contact-box-val" href="mailto:ikramc.work@gmail.com">ikramc.work@gmail.com</a>
-            </div>
-            <button class="icon-btn mono" type="button" data-copy-email="ikramc.work@gmail.com">
-              Copy
-            </button>
-          </div>
-
-          <div class="contact-box">
-            <div>
-              <span class="contact-box-label mono">Location &amp; Right to Work</span>
-              <span class="contact-box-val">London / East Anglia (UK Citizen)</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="footer-columns">
+        <p class="display contact-kicker">Have a difficult problem?</p>
+        <a class="display contact-email" id="contact-title" href="mailto:ikramc.work@gmail.com">
+          Let’s talk<span>.</span>
+        </a>
+        <div class="contact-bottom mono">
           <div>
-            <p class="footer-col-title mono">Profiles &amp; Writing</p>
-            <ul class="footer-list">
-              <li><a href="https://github.com/Ikram-c" target="_blank" rel="noopener noreferrer">GitHub (@Ikram-c) &nearr;</a></li>
-              <li><a href="https://medium.com/@ikramchoudhury0" target="_blank" rel="noopener noreferrer">Medium (@ikramchoudhury0) &nearr;</a></li>
-              <li><a href="https://substack.com/@ikramc" target="_blank" rel="noopener noreferrer">Substack (@ikramc) &nearr;</a></li>
-            </ul>
+            <p>Based in London / East Anglia</p>
+            <p>UK citizen · Open to roles & collaborations</p>
           </div>
-
-          <div>
-            <p class="footer-col-title mono">Publications &amp; Code</p>
-            <ul class="footer-list">
-              <li><a href="https://doi.org/10.17895/ices.pub.31161292" target="_blank" rel="noopener noreferrer">ICES WKETAC Report (DOI) &nearr;</a></li>
-              <li><a href="https://www.researchgate.net/publication/404040988_Workshop_on_emerging_methods_and_technologies_for_the_automated_analysis_of_calcified_structures_WKETAC" target="_blank" rel="noopener noreferrer">ResearchGate Publication &nearr;</a></li>
-              <li><a href="https://github.com/stars/Ikram-c/lists/showcase-repos" target="_blank" rel="noopener noreferrer">12 Showcase Repos &nearr;</a></li>
-            </ul>
+          <div class="socials">
+            <a href="https://github.com/Ikram-c" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://medium.com/@ikramchoudhury0" target="_blank" rel="noopener noreferrer">Medium ↗</a>
+            <a href="https://substack.com/@ikramc" target="_blank" rel="noopener noreferrer">Substack ↗</a>
           </div>
-
-          <div>
-            <p class="footer-col-title mono">Jump To</p>
-            <ul class="footer-list mono">
-              <li><a href="#intro">1. Intro &amp; Stack</a></li>
-              <li><a href="#highlight">2. ICES Highlight</a></li>
-              <li><a href="#demos">3. Usable Demos</a></li>
-              <li><a href="#repos">4. Showcase Repos</a></li>
-              <li><a href="#cv">5. Experience &amp; CV</a></li>
-            </ul>
-          </div>
+          <a href="#top">Back to top ↑</a>
         </div>
       </section>
     </main>
 
-    <footer class="footnote mono">
-      <span>&copy; 2026 Ikram Choudhury</span>
-      <a class="top-jump" href="#top">Back to top &uarr;</a>
-    </footer>
-  </div>
-
-  <div class="toast mono" id="toast" role="status" aria-live="polite">
-    Copied ikramc.work@gmail.com
-  </div>
-</body>
+    <div class="toast mono" id="toast" role="status" aria-live="polite">Email copied</div>
+  </body>
 </html>
