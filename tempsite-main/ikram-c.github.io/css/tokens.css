@@ -255,7 +255,7 @@ img {
   z-index: 2;
   margin: 0 0 2rem;
   font-size: clamp(6rem, 13.5vw, 14rem);
-  line-height: 0.73;
+  line-height: 0.84;
   letter-spacing: -0.015em;
   text-transform: uppercase;
   text-wrap: balance;
@@ -374,7 +374,7 @@ img {
   max-width: 60rem;
   margin: 0;
   font-size: clamp(3.2rem, 6.4vw, 7.5rem);
-  line-height: 0.95;
+  line-height: 1.02;
   letter-spacing: -0.015em;
   text-transform: uppercase;
   text-wrap: balance;
@@ -413,7 +413,7 @@ img {
 .about h2 {
   margin: 1rem 0 0;
   font-size: clamp(5rem, 10vw, 11rem);
-  line-height: 0.82;
+  line-height: 0.92;
   letter-spacing: -0.015em;
   text-transform: uppercase;
   text-wrap: balance;
@@ -503,7 +503,7 @@ img {
   margin: 2rem 0;
   color: var(--acid);
   font-size: clamp(4rem, 7vw, 7.5rem);
-  line-height: 0.86;
+  line-height: 0.96;
   letter-spacing: -0.01em;
   text-transform: uppercase;
   text-wrap: balance;
@@ -576,7 +576,7 @@ img {
 .project h3 {
   margin: 0;
   font-size: clamp(3.5rem, 7vw, 7rem);
-  line-height: 0.9;
+  line-height: 0.98;
   letter-spacing: -0.005em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
@@ -741,7 +741,7 @@ img {
 
 .timeline-role {
   font-size: clamp(2.6rem, 5vw, 5rem);
-  line-height: 0.95;
+  line-height: 1.02;
   letter-spacing: 0;
   text-transform: uppercase;
 }
@@ -824,7 +824,7 @@ details[open] .timeline-toggle::after {
   width: fit-content;
   margin: 0;
   font-size: clamp(7rem, 19vw, 21rem);
-  line-height: 0.82;
+  line-height: 0.94;
   letter-spacing: -0.02em;
   text-decoration: none;
   text-transform: uppercase;
@@ -874,7 +874,7 @@ details[open] .timeline-toggle::after {
 @media (min-width: 901px) and (max-width: 1100px) {
   .hero h1 {
     font-size: clamp(5.5rem, 11vw, 8rem);
-    line-height: 0.78;
+    line-height: 0.86;
   }
 
   .hero-grid {
@@ -929,7 +929,7 @@ details[open] .timeline-toggle::after {
 
   .hero h1 {
     font-size: clamp(5.5rem, 18vw, 9rem);
-    line-height: 0.78;
+    line-height: 0.86;
   }
 
   .portrait-frame {
@@ -1012,7 +1012,7 @@ details[open] .timeline-toggle::after {
 
   .hero h1 {
     font-size: clamp(4.2rem, 20vw, 7rem);
-    line-height: 0.82;
+    line-height: 0.9;
   }
 
   .portrait-frame figcaption {
@@ -1022,7 +1022,7 @@ details[open] .timeline-toggle::after {
   .section-heading h2,
   .about h2 {
     font-size: clamp(3.6rem, 18vw, 6rem);
-    line-height: 0.88;
+    line-height: 0.96;
   }
 
   .feature-image img {
@@ -1133,7 +1133,7 @@ details[open] .timeline-toggle::after {
   .contact-email {
     max-width: 100%;
     font-size: clamp(4.25rem, 22vw, 7rem);
-    line-height: 0.9;
+    line-height: 1;
   }
 
   .socials {
