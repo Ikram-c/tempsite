@@ -625,30 +625,31 @@ img {
 
 .about-collage {
   position: relative;
-  min-height: clamp(36rem, 50vw, 48rem);
+  min-height: clamp(30rem, 38vw, 38rem);
 }
 
 .about-photo-primary {
   position: absolute;
   top: 0;
   left: 0;
-  width: 66%;
-  padding: 0.65rem;
+  width: 88%;
+  padding: 0.5rem;
   border: 1px solid var(--ink);
   background: var(--paper);
   transform: none;
 }
 
 .about-photo-primary img {
-  aspect-ratio: 0.67;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center;
 }
 
 .about-photo-secondary {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 62%;
+  width: 52%;
   padding: 0.5rem;
   background: var(--ink);
   box-shadow: -1rem 1rem 0 var(--paper-bright);
@@ -964,7 +965,7 @@ details[open] .timeline-toggle::after {
 
   .about-collage {
     width: min(100%, 42rem);
-    min-height: clamp(32rem, 85vw, 42rem);
+    min-height: clamp(30rem, 75vw, 36rem);
     margin-inline: auto;
   }
 
@@ -1066,15 +1067,15 @@ details[open] .timeline-toggle::after {
   }
 
   .about-collage {
-    min-height: clamp(24rem, 115vw, 31rem);
+    min-height: clamp(20rem, 85vw, 25rem);
   }
 
   .about-photo-primary {
-    width: 70%;
+    width: 92%;
   }
 
   .about-photo-secondary {
-    width: 65%;
+    width: 58%;
   }
 
   .scribble {
@@ -1192,7 +1193,7 @@ details[open] .timeline-toggle::after {
   }
 
   .about-collage {
-    min-height: clamp(22rem, 112vw, 28rem);
+    min-height: clamp(19rem, 86vw, 23rem);
   }
 
   .skill-grid span {
